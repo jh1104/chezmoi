@@ -5,11 +5,11 @@ return {
       sources = {
         explorer = {
           include = { ".github" },
-          exclude = { "gen" },
+          exclude = { "**/gen" },
         },
         files = {
           hidden = true,
-          exclude = { "gen" },
+          exclude = { "**/gen/" },
         },
       },
       config = function(opts)
